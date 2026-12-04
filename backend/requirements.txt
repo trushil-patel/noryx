@@ -33,7 +33,7 @@ idna==3.18
 jusText==3.0.2
 license-expression==30.4.4
 lxml==6.1.1
-lxml_html_clean==0.4.5
+lxml_html_clean==0.4.7
 markdown-it-py==4.2.0
 mdurl==0.1.2
 # Editable install with no version control (memora-backend==2.0.0)
